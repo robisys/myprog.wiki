@@ -26,6 +26,13 @@ Pull requests help you collaborate on code with other people. As pull requests a
 Ausgangssprache: Englisch
 Pull-Anforderungen helfen Sie mit anderen Menschen in Warteschlangen zusammenarbeiten . Als Pull-Anforderungen erstellt werden, werden sie hier in einem durchsuchbaren und filterbar Liste angezeigt. Um zu beginnen, sollten Sie einen Pull-Request erstellen.
 
+https://github.com/pulls
+https://github.com/issues
+https://gist.github.com/
+https://github.com/new
+
+https://github.com/robisys
+https://github.com/robisys
 https://github.com/robisys/myprog
 https://github.com/robisys/myprog/issues
 https://github.com/robisys/myprog/pulls
@@ -33,7 +40,9 @@ https://github.com/robisys/myprog/wiki
 https://github.com/robisys/myprog/pulse
 https://github.com/robisys/myprog/graphs
 https://github.com/robisys/myprog/settings
-https://github.com/settings/profile  
+https://github.com/robisys/myprog/subscription
+
+[settings/profile]( https://github.com/settings/profile)  
 https://github.com/settings/admin
 https://github.com/settings/emails
 https://github.com/settings/notifications
