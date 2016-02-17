@@ -40,17 +40,17 @@ Pull-Anforderungen helfen Sie mit anderen Menschen in Warteschlangen zusammenarb
 
 [robisys/myprog] (https://github.com/robisys/myprog)
 
-[ robisys/myprog/](https://github.com/robisys/myprog/issues)
+[ robisys/myprog/issues](https://github.com/robisys/myprog/issues)
 
-[ robisys/myprog/](https://github.com/robisys/myprog/pulls)
+[ robisys/myprog/pulls](https://github.com/robisys/myprog/pulls)
 
 [ robisys/myprog/](https://github.com/robisys/myprog/wiki)
 
-[robisys/myprog/](https://github.com/robisys/myprog/pulse)
+[robisys/myprog/wiki](https://github.com/robisys/myprog/pulse)
 
-[robisys/myprog/] (https://github.com/robisys/myprog/graphs)
+[robisys/myprog/graphs] (https://github.com/robisys/myprog/graphs)
 
-[robisys/myprog] (https://github.com/robisys/myprog/settings)
+[robisys/myprog/settings] (https://github.com/robisys/myprog/settings)
 
 [robisys/myprog/subscription]( https://github.com/robisys/myprog/subscription)
 
@@ -89,7 +89,7 @@ Pull-Anforderungen helfen Sie mit anderen Menschen in Warteschlangen zusammenarb
 
 [status](https://status.github.com/)
 
-[developer ](https://developer.github.com/)
+[developer API](https://developer.github.com/)
 
 [training](https://training.github.com/)
 
