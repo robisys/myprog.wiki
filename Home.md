@@ -6,6 +6,14 @@ Welcome to the myprog wiki!
 [Crates](https://crates.io)
 
 `code einfuegen`
+Welcome to Issues!
+
+Issues are used to track todos, bugs, feature requests, and more. As issues are created, they’ll appear here in a searchable and filterable list. To get started, you should create an issue.
+
+Willkommen zu Fragen!
+
+Probleme werden verwendet, todos, Bugs, Feature-Anfragen zu verfolgen, und vieles mehr. Als Themen erstellt werden, werden sie hier in einem durchsuchbaren und filterbar Liste angezeigt. Um zu beginnen, sollten Sie eine Ausgabe erstellen.
+
 
 Welcome to Pull Requests!
 
