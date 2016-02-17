@@ -26,42 +26,77 @@ Pull requests help you collaborate on code with other people. As pull requests a
 Ausgangssprache: Englisch
 Pull-Anforderungen helfen Sie mit anderen Menschen in Warteschlangen zusammenarbeiten . Als Pull-Anforderungen erstellt werden, werden sie hier in einem durchsuchbaren und filterbar Liste angezeigt. Um zu beginnen, sollten Sie einen Pull-Request erstellen.
 
-https://github.com/pulls
-https://github.com/issues
-https://gist.github.com/
-https://github.com/new
+[pulls](https://github.com/pulls)
 
-https://github.com/robisys
-https://github.com/robisys
-https://github.com/robisys/myprog
-https://github.com/robisys/myprog/issues
-https://github.com/robisys/myprog/pulls
-https://github.com/robisys/myprog/wiki
-https://github.com/robisys/myprog/pulse
-https://github.com/robisys/myprog/graphs
-https://github.com/robisys/myprog/settings
-https://github.com/robisys/myprog/subscription
+[issues](https://github.com/issues)
+
+[gist](https://gist.github.com/)
+
+[new](https://github.com/new)
+
+[github](https://github.com/robisys)
+
+[robisys ](https://github.com/robisys)
+
+[robisys/myprog] (https://github.com/robisys/myprog)
+
+[ robisys/myprog/](https://github.com/robisys/myprog/issues)
+
+[ robisys/myprog/](https://github.com/robisys/myprog/pulls)
+
+[ robisys/myprog/](https://github.com/robisys/myprog/wiki)
+
+[robisys/myprog/](https://github.com/robisys/myprog/pulse)
+
+[robisys/myprog/] (https://github.com/robisys/myprog/graphs)
+
+[robisys/myprog] (https://github.com/robisys/myprog/settings)
+
+[robisys/myprog/subscription]( https://github.com/robisys/myprog/subscription)
+
 
 [settings/profile]( https://github.com/settings/profile)  
-https://github.com/settings/admin
-https://github.com/settings/emails
-https://github.com/settings/notifications
-https://github.com/settings/billing
-https://github.com/settings/ssh
-https://github.com/settings/security
-https://github.com/settings/applications
-https://github.com/settings/tokens
-https://github.com/settings/repositories
-https://github.com/settings/organizations
-https://help.github.com/articles/github-terms-of-service/
-https://github.com/site/privacy
-https://github.com/security
-https://github.com/contact
-https://help.github.com/
-https://status.github.com/
-https://developer.github.com/
-https://training.github.com/
-https://shop.github.com/
-https://github.com/blog
-https://github.com/about
-https://github.com/pricing
+
+[settings/admin ](https://github.com/settings/admin)
+
+[ settings/emails](https://github.com/settings/emails)
+
+[ settings/notifications](https://github.com/settings/notifications)
+
+[settings/billing ](https://github.com/settings/billing)
+
+[settings/ssh](https://github.com/settings/ssh)
+
+[settings/security ](https://github.com/settings/security)
+
+[settings/applications](https://github.com/settings/applications)
+
+[settings/tokens](https://github.com/settings/tokens)
+
+[settings/repositories](https://github.com/settings/repositories)
+
+[settings/organizations ](https://github.com/settings/organizations)
+
+[articles/github-terms-of-service ](https://help.github.com/articles/github-terms-of-service/)
+
+[privacy ](https://github.com/site/privacy)
+
+[security ](https://github.com/security)
+
+[contact ](https://github.com/contact)
+
+[help ](https://help.github.com/)
+
+[status](https://status.github.com/)
+
+[developer ](https://developer.github.com/)
+
+[training](https://training.github.com/)
+
+[shop ](https://shop.github.com/)
+
+[blog](https://github.com/blog)
+
+[about ](https://github.com/about)
+
+[pricing ](https://github.com/pricing)
